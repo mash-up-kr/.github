@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/mash-up-kr/.github/main/images/mash-up-16th.png" width="100%" alt="Mash-Up Banner">
+
 # Mash-Up
 
 <details>
